@@ -17,7 +17,7 @@ ul {
   background-color: #f0f0f0; /* Light gray background for the navbar */
 }
 
-.navbar .buttonStyle a{
+.buttonStyle a{
   background-color: #052243; /* Blue background */
   color: white; /* White text */
   padding: 10px; /* Some padding for better appearance */
@@ -35,4 +35,15 @@ ul {
   padding: 10px;
   background-color: #f0f0f0; /* Light gray background for the navbar */
   gap: 100px;
+}
+
+.imageContainer {
+  width: 150px;      /* Equal width and height make a circle */
+  height: 150px;     /* Otherwise it will be an oval */
+  border-radius: 50%; /* Creates the circular shape */
+  object-fit: cover; /* Ensures the image fits well within the circle */
+}
+
+.bold{
+  text-align: center;
 }
