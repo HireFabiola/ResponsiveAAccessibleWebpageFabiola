@@ -34,7 +34,7 @@ ul {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: space-around;
   padding: 10px;
   background-color: teal; 
   gap: 100px;
@@ -85,7 +85,7 @@ ul {
 
 header {
     border-width: 5px;
-    border-style: solid;/* Other styles include: dotted, double, groove, ridge, etc. */
+    border-style: solid;
     border-color: teal;
 }
 
