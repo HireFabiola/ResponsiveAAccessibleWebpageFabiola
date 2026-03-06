@@ -1,8 +1,8 @@
 .imageContainer{
-  width: 150px;      /* Equal width and height make a circle */
-  height: 150px;     /* Otherwise it will be an oval */
-  border-radius: 50%; /* Creates the circular shape */
-  object-fit: cover; /* Ensures the image fits well within the circle */
+  width: 150px;      
+  height: 150px;     
+  border-radius: 50%; 
+  object-fit: cover; 
 }
 
 ul {
@@ -14,51 +14,63 @@ ul {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background-color: #f0f0f0; /* Light gray background for the navbar */
+  background-color: #f0f0f0; 
 }
 
 .buttonStyle a{
-  background-color: #052243; /* Blue background */
-  color: white; /* White text */
-  padding: 10px; /* Some padding for better appearance */
-  border:#052243; /* Remove default border */
-  border-radius: 5px; /* Rounded corners */
-  cursor: pointer; /* Pointer cursor on hover */
+  background-color: #052243; 
+  color: white; 
+  padding: 10px; 
+  border:#052243; 
+  border-radius: 5px; 
+  cursor: pointer; 
   font-weight:bold;
   font-size: 500px;
+  min-width: 0;
 }
+
 
 .navbar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   padding: 10px;
   background-color: teal; 
   gap: 100px;
+  
 }
+
+@media (max-width: 768px){
+  .navbar{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+  }
+  }
 
 .imageContainer {
-  width: 150px;      /* Equal width and height make a circle */
-  height: 150px;     /* Otherwise it will be an oval */
-  border-radius: 50%; /* Creates the circular shape */
-  object-fit: cover; /* Ensures the image fits well within the circle */
+  width: 150px;      
+  height: 150px;     
+  border-radius: 50%; 
+  object-fit: cover; 
 }
 
-.bold{
+.formatText{
   text-align: center;
 }
 
 .grid-container {
   display: flex;
   display:inline;
-  border: 5px; 
   border-color: teal;
   
 }
 
 .grid-container2 {
   display: flex;
-  
+  flex-wrap: wrap;
 }
 
 
@@ -76,3 +88,5 @@ header {
     border-style: solid;/* Other styles include: dotted, double, groove, ridge, etc. */
     border-color: teal;
 }
+
+.
