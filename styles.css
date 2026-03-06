@@ -33,7 +33,7 @@ ul {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background-color: #f0f0f0; /* Light gray background for the navbar */
+  background-color: teal; 
   gap: 100px;
 }
 
@@ -46,4 +46,33 @@ ul {
 
 .bold{
   text-align: center;
+}
+
+.grid-container {
+  display: flex;
+  display:inline;
+  border: 5px; 
+  border-color: teal;
+  
+}
+
+.grid-container2 {
+  display: flex;
+  
+}
+
+
+.item {
+  display: flex;
+  flex: 1;
+ 
+  display: block;
+  justify-content: center;
+  align-items: center;
+}
+
+header {
+    border-width: 5px;
+    border-style: solid;/* Other styles include: dotted, double, groove, ridge, etc. */
+    border-color: teal;
 }
