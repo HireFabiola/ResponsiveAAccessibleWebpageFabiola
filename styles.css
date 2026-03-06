@@ -89,3 +89,12 @@ header {
     border-color: teal;
 }
 
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+footer{
+  padding: 5px;
+  background-color: #fcac22;
+}
