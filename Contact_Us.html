@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,45 +9,57 @@
 </head>
 
 <body>
-<header class="logo">
-   
+    <header class="logo">
+
         <img class="imageContainer" src="images/logo.png" alt="Accessible Learning Technology">
         <h1>Accessible Design Co.</h1>
-</header>
+    </header>
 
- <nav role="navigation"; class="navbar">
+    <nav role="navigation" ; class="navbar">
         <a class="buttonStyle" href="index.html">Home</a>
         <a class="buttonStyle" href="About_Us.html">About</a>
         <a class="buttonStyle" href="Services.html">Services</a>
         <a class="buttonStyle" href="Contact_Us.html">Contact</a>
-</nav>
- 
+    </nav>
 
-<main style="padding: 20px; text-align: center;">
-    <section>
-         <h2 style="text-align: center;">Contact Us Today</h2>
-         <div class="backgroundImage">
-        <img src="images/Contact_Us_Page.jpg"></div>
 
-        <p>Fill out the form below and one of our representatives will be in touch with you shortly.</p>
+    <main style="padding: 20px; text-align: center;">
+        <section>
+            <h2 style="text-align: center;">Contact Us Today</h2>
+            <div class="backgroundImage">
+                <img src="images/Contact_Us_Page.jpg">
+            </div>
 
-    <form action="submit_form.php" method="POST">
-    <label for="name">Name:</label><p></p>
-    <input type="text" id="name" name="name" required><p></p>
-    <label for="email">Email:</label><p></p>
-    <input type="email" id="email" name="email" required><p></p>
-    <label for="subject">Subject</label><p></p>
-    <input type="text" id="subject" name="subject" required><p></p>
-    <label for="message">Message:</label><p></p>
-    <textarea id="message" name="message" rows="4" required></textarea><p></p>
+            <p>Fill out the form below and one of our representatives will be in touch with you shortly.</p>
 
-    <button type="submit">Submit</button>
-    </form>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Name:</label>
+                <p></p>
+                <input type="text" id="name" name="name" required aria-invalid="false">
+                <p></p>
+                <label for="email">Email:</label>
+                <p></p>
+                <input type="email" id="email" name="email" required aria-invalid="false">
+                <p></p>
+                <label for="subject">Subject</label>
+                <p></p>
+                <input type="text" id="subject" name="subject" required aria-invalid="false">
+                <p></p>
+                <label for="message">Message:</label>
+                <p></p>
+                <textarea id="message" name="message" rows="4" requiredaria-invalid="false"></textarea>
+                <p></p>
 
-    <p>Prefer to chat?  Call 800-123-ADCO</p>
-    </section>
-</main>
+                <button type="submit">Submit</button>
+            </form>
 
-<footer>Designed by @HireFabiola PerScholas Class 2026</footer>
+            <p>Prefer to chat? Call 800-123-ADCO</p>
+        </section>
+    </main>
+    <footer class="logoContainer">&copy;HireFabiola @PerScholas Class 2026 123 NewHire St, Atlanta, GA
+        <div class="socials"><img src="images/AdobeStock_1806087658_Editorial_Use_Only.png" width="150px">
+        </div>
+    </footer>
 </body>
+
 </html>
