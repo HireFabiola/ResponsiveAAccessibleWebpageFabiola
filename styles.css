@@ -94,6 +94,7 @@ footer{
   padding: 3px;
   background-color: #fcac22;
   text-align: left;
+  
 }
 
 .servicesContainer{
@@ -114,4 +115,10 @@ footer{
     align-items: center;
     justify-content: center;
   }
+  }
+
+  .logoContainer{
+    display:flex;
+    justify-content: right;
+  
   }
